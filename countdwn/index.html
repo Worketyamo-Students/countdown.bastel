@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>countdown</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        #gradiant4 {
+            width: 252;
+            height: 76;
+            opacity: 1;
+            top: 575px;
+            left: 600px;
+            border-radius: 16px;
+            border-width: 1px;
+            padding-top: 23px;
+            padding-right: 93.5px;
+            padding-bottom: 23px;
+            padding-left: 93.5px;
+            gap: 8px;
+            background: linear-gradient(180deg, rgba(255, 5, 5, 0.2) 15.62%, rgba(0, 0, 0, 0.2) 100%);
+
+
+        }
+
+        #gradiant2 {
+            background: linear-gradient(144.48deg, #28272F 9.13%, #040404 62.89%);
+
+        }
+
+        #gradiant3 {
+            background: linear-gradient(144.48deg, #28272F 9.13%, #040404 62.89%);
+            width: 252;
+            height: 76;
+            opacity: 1;
+            top: 575px;
+            left: 600px;
+            border-radius: 16px;
+            border-width: 1px;
+            padding-top: 23px;
+            padding-right: 85px;
+            padding-bottom: 23px;
+            padding-left: 85px;
+            gap: 8px;
+
+
+        }
+    </style>
+</head>
+
+<body class="m-0 w-full h-full bg-[url(Assets/images/image1.jpg)] bg-auto bg-center bg-no-repeat">
+
+    <div id="gradiant" class="w-full h-[100vh] flex flex-col justify-center items-center">
+        <!-- timer & button -->
+        <div class="flex flex-col justify-center items-center gap-20">
+            <!-- timer-box -->
+            <div
+                class="flex justify-center items-center w-[600px] h-[300px] bg-[url(Assets/images/blur.svg)] bg-auto bg-center bg-no-repeat backdrop-blur-[64px] rounded-[40px]">
+                <!-- timer -->
+                <div id="gradiant2"
+                    class=" text-[#AAAAAA] text-[110px]  w-[90%] h-[90%] rounded-[40px] flex justify-center items-center">
+                    <span id="timer">11:59:50</span>
+                </div>
+            </div>
+            <!-- buton -->
+            <div class="flex gap-10 items-center">
+                <button id="gradiant3" class="flex justify-center items-center text-[#AAAAAA]">STAR</button>
+                <!-- <button id="gradiant4" class="flex justify-center items-center text-[#AAAAAA]">STOP</button> -->
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="./Assets/javascript/index.js"></script>
+</body>
+
+</html>
